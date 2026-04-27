@@ -1,0 +1,1069 @@
+[
+  {
+    "category": "Principes et valeurs de la République",
+    "question": "Quand la sécurité sociale a-t-elle été établie en France ?",
+    "answers": [
+      "En 1945",
+      "En 1789",
+      "En 1905",
+      "En 2000"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Principes et valeurs de la République",
+    "question": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+    "answers": [
+      "1905",
+      "1789",
+      "1945",
+      "2001"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Principes et valeurs de la République",
+    "question": "Que dit la loi de 1905 ?",
+    "answers": [
+      "Elle sépare les Églises et l'État",
+      "Elle crée une religion officielle",
+      "Elle interdit toute croyance",
+      "Elle finance les cultes"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Principes et valeurs de la République",
+    "question": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+    "answers": [
+      "Le 9 décembre",
+      "Le 14 juillet",
+      "Le 1er mai",
+      "Le 11 novembre"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Principes et valeurs de la République",
+    "question": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+    "answers": [
+      "La loi de 1905",
+      "La Constitution de 1958",
+      "La Déclaration de 1789",
+      "Le Code civil"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui est élu lors des élections municipales ?",
+    "answers": [
+      "Les conseillers municipaux",
+      "Le Président",
+      "Les députés européens",
+      "Les sénateurs"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "L'inscription sur les listes électorales est :",
+    "answers": [
+      "Un préalable pour voter",
+      "Automatique à 18 ans",
+      "Interdite aux jeunes",
+      "Facultative pour les mineurs"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+    "answers": [
+      "Être inscrit sur la liste électorale",
+      "Être élu",
+      "Être marié",
+      "Avoir un emploi"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+    "answers": [
+      "Être inscrit sur les listes électorales",
+      "Être élu maire auparavant",
+      "Avoir un diplôme",
+      "Être militaire"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Parmi ces autorités, laquelle est élue ?",
+    "answers": [
+      "Le maire",
+      "Le préfet",
+      "Le ministre",
+      "Le juge"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "À quel âge peut-on devenir électeur ?",
+    "answers": [
+      "18 ans",
+      "16 ans",
+      "21 ans",
+      "25 ans"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "En France, est-ce obligatoire de voter ?",
+    "answers": [
+      "Non",
+      "Oui",
+      "Seulement pour les jeunes",
+      "Seulement pour les hommes"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Comment sont désignés les députés ?",
+    "answers": [
+      "Par élection directe",
+      "Par nomination présidentielle",
+      "Par tirage au sort",
+      "Par désignation ministérielle"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui vote les lois ?",
+    "answers": [
+      "Les parlementaires",
+      "Le maire",
+      "Le préfet",
+      "Le juge"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+    "answers": [
+      "6 ans pour les deux",
+      "4 ans pour les deux",
+      "5 ans pour les deux",
+      "7 ans pour les deux"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui est élu lors des élections législatives ?",
+    "answers": [
+      "Les députés",
+      "Les sénateurs",
+      "Le Président",
+      "Les maires"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle est la durée du mandat des députés ?",
+    "answers": [
+      "5 ans",
+      "4 ans",
+      "6 ans",
+      "3 ans"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle est la durée du mandat des sénateurs ?",
+    "answers": [
+      "6 ans",
+      "5 ans",
+      "4 ans",
+      "3 ans"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui dirige l'action du gouvernement ?",
+    "answers": [
+      "Le Premier ministre",
+      "Le président du Sénat",
+      "Le maire",
+      "Le préfet"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui gère les collèges publics ?",
+    "answers": [
+      "Les départements",
+      "Les communes",
+      "L’État",
+      "Les régions"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui gère les écoles primaires et maternelles publiques ?",
+    "answers": [
+      "Les communes",
+      "Les régions",
+      "Les départements",
+      "L’Union européenne"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Comment sont désignés les maires ?",
+    "answers": [
+      "Par le conseil municipal",
+      "Par le Président",
+      "Par tirage au sort",
+      "Par les citoyens directement"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+    "answers": [
+      "La région",
+      "La commune",
+      "Le département",
+      "L’État"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+    "answers": [
+      "Le référendum",
+      "Le vote municipal",
+      "Le tirage au sort",
+      "Le discours présidentiel"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui assure l'intérim du président de la République en cas de décès ?",
+    "answers": [
+      "Le président du Sénat",
+      "Le Premier ministre",
+      "Le maire de Paris",
+      "Le ministre de l’Intérieur"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quel est le rôle du Conseil constitutionnel ?",
+    "answers": [
+      "Veiller à la conformité des lois à la Constitution",
+      "Gérer les élections municipales",
+      "Diriger l’armée",
+      "Fixer les impôts"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Combien y a-t-il de départements en France ?",
+    "answers": [
+      "101",
+      "75",
+      "50",
+      "200"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui représente l'État dans un département ?",
+    "answers": [
+      "Le préfet",
+      "Le maire",
+      "Le député",
+      "Le président de région"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+    "answers": [
+      "Avec le traité de Maastricht (1992)",
+      "Avec le traité de Rome (1957)",
+      "En 2004",
+      "En 2016"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quel est le dernier État à avoir intégré l'Union Européenne en 2013 ?",
+    "answers": [
+      "Croatie",
+      "Serbie",
+      "Turquie",
+      "Norvège"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui a composé l'hymne de l'Union européenne ?",
+    "answers": [
+      "Beethoven",
+      "Mozart",
+      "Chopin",
+      "Vivaldi"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quand est célébrée la journée de l'Europe ?",
+    "answers": [
+      "9 mai",
+      "14 juillet",
+      "1er janvier",
+      "21 juin"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Où est le siège de la Banque centrale européenne ?",
+    "answers": [
+      "Francfort (Allemagne)",
+      "Paris (France)",
+      "Bruxelles (Belgique)",
+      "Madrid (Espagne)"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Où est le siège de la Commission européenne ?",
+    "answers": [
+      "Bruxelles (Belgique)",
+      "Berlin (Allemagne)",
+      "Rome (Italie)",
+      "Lisbonne (Portugal)"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui siège au Parlement européen ?",
+    "answers": [
+      "Les députés européens",
+      "Les maires",
+      "Les présidents de région",
+      "Les préfets"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Les citoyens de l'Union européenne peuvent-ils voter aux élections locales dans un autre État de l'Union ?",
+    "answers": [
+      "Oui",
+      "Non",
+      "Seulement aux présidentielles",
+      "Seulement aux législatives"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+    "answers": [
+      "27",
+      "15",
+      "32",
+      "50"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+    "answers": [
+      "1992",
+      "1957",
+      "2004",
+      "2010"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quelle est la devise de l'Union européenne ?",
+    "answers": [
+      "Unité dans la diversité",
+      "Liberté, égalité, fraternité",
+      "Force et honneur",
+      "Progrès et paix"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Quel est l'hymne de l'Union Européenne ?",
+    "answers": [
+      "L’Ode à la joie",
+      "La Marseillaise",
+      "God Save the Queen",
+      "L’hymne à l’amour"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Qui élit les députés européens ?",
+    "answers": [
+      "Les citoyens de l’Union européenne",
+      "Les maires",
+      "Les gouvernements",
+      "Les présidents de région"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Système institutionnel et politique",
+    "question": "Où est le siège du Parlement européen ?",
+    "answers": [
+      "Strasbourg (France)",
+      "Rome (Italie)",
+      "Madrid (Espagne)",
+      "Lisbonne (Portugal)"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Droits et devoirs",
+    "question": "Que dit l'article 1er de la Constitution française ?",
+    "answers": [
+      "La France est une République indivisible, laïque, démocratique et sociale",
+      "La France est une monarchie",
+      "La France est religieuse",
+      "La France est fédérale"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Droits et devoirs",
+    "question": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
+    "answers": [
+      "La Déclaration des droits de l’homme et du citoyen",
+      "La Constitution européenne",
+      "Le Code du travail",
+      "Le Code de la route"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Droits et devoirs",
+    "question": "À quel âge est la majorité numérique en France ?",
+    "answers": [
+      "15 ans",
+      "18 ans",
+      "13 ans",
+      "21 ans"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Droits et devoirs",
+    "question": "Pour obtenir une carte d'identité, il faut :",
+    "answers": [
+      "Fournir des documents officiels",
+      "Être majeur",
+      "Avoir un travail",
+      "Être marié"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Droits et devoirs",
+    "question": "Quel est l'âge de la majorité civile en France ?",
+    "answers": [
+      "18 ans",
+      "16 ans",
+      "21 ans",
+      "25 ans"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Pourquoi l'année 1958 est importante pour la France ?",
+    "answers": [
+      "Naissance de la Ve République",
+      "Fin de la Révolution",
+      "Création de l’euro",
+      "Entrée dans l’UE"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Simone Veil est une figure importante de l'histoire française. Elle a notamment :",
+    "answers": [
+      "Fait adopter la loi sur l’IVG",
+      "Fondé l’ONU",
+      "Écrit la Marseillaise",
+      "Dirigé l’armée"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+    "answers": [
+      "Reims",
+      "Paris",
+      "Lyon",
+      "Bordeaux"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+    "answers": [
+      "Louis XVI",
+      "Louis XIV",
+      "Napoléon Ier",
+      "Charles X"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "En quelle année Napoléon Ier est-il devenu empereur ?",
+    "answers": [
+      "1804",
+      "1789",
+      "1815",
+      "1848"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "De quand date l'appel à la résistance du général de Gaulle ?",
+    "answers": [
+      "18 juin 1940",
+      "11 novembre 1918",
+      "14 juillet 1789",
+      "8 mai 1945"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui a rendu l'école gratuite, laïque et obligatoire ?",
+    "answers": [
+      "Jules Ferry",
+      "Napoléon Ier",
+      "De Gaulle",
+      "Louis XIV"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+    "answers": [
+      "1962",
+      "1958",
+      "1945",
+      "1789"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "En quelle année l'Union européenne a-t-elle été fondée ?",
+    "answers": [
+      "1992",
+      "1957",
+      "2002",
+      "1945"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Sous quel président a été abolie la peine de mort en France ?",
+    "answers": [
+      "François Mitterrand",
+      "Charles de Gaulle",
+      "Jacques Chirac",
+      "Nicolas Sarkozy"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle est la première étape de la construction européenne en 1951 ?",
+    "answers": [
+      "La CECA",
+      "Le traité de Maastricht",
+      "L’euro",
+      "Le Parlement européen"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+    "answers": [
+      "Jean Moulin",
+      "Napoléon",
+      "Louis XIV",
+      "Jules Ferry"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+    "answers": [
+      "1848",
+      "1789",
+      "1945",
+      "1905"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui a aboli l'esclavage en France ?",
+    "answers": [
+      "Victor Schoelcher",
+      "Napoléon",
+      "De Gaulle",
+      "Louis XIV"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Depuis quelle année l'école publique est-elle gratuite ?",
+    "answers": [
+      "1881",
+      "1789",
+      "1945",
+      "2000"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+    "answers": [
+      "25 août 1944",
+      "8 mai 1945",
+      "18 juin 1940",
+      "11 novembre 1918"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+    "answers": [
+      "Nantes",
+      "Marseille",
+      "Calais",
+      "Nice"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui a peint \"La liberté guidant le peuple\" ?",
+    "answers": [
+      "Eugène Delacroix",
+      "Monet",
+      "Renoir",
+      "Cézanne"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Où peut-on voir des peintures préhistoriques en France ?",
+    "answers": [
+      "À Lascaux",
+      "À Paris",
+      "À Marseille",
+      "À Lille"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel peintre célèbre a peint les Nymphéas ?",
+    "answers": [
+      "Claude Monet",
+      "Renoir",
+      "Picasso",
+      "Rodin"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "Quel numéro d'urgence permet d'appeler la police ?",
+    "answers": [
+      "17",
+      "15",
+      "18",
+      "112"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+    "answers": [
+      "15",
+      "17",
+      "18",
+      "112"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "Qui peut demander le divorce de personnes mariées ?",
+    "answers": [
+      "L’un des deux époux",
+      "Le maire",
+      "La famille",
+      "Le préfet"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "Qu'est-ce que le tiers payant ?",
+    "answers": [
+      "Ne pas avancer les frais médicaux",
+      "Payer deux fois",
+      "Être remboursé plus tard",
+      "Changer de médecin"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+    "answers": [
+      "Oui",
+      "Non",
+      "Seulement après 10 ans",
+      "Seulement avec un diplôme"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "À quel âge commence l'instruction obligatoire des enfants ?",
+    "answers": [
+      "3 ans",
+      "6 ans",
+      "2 ans",
+      "5 ans"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Vivre dans la société française",
+    "question": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+    "answers": [
+      "28 jours",
+      "14 jours",
+      "7 jours",
+      "3 jours"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Combien y a-t-il de régions en France métropolitaine ?",
+    "answers": [
+      "13",
+      "18",
+      "22",
+      "10"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "De quelle ville française décolle la fusée Ariane ?",
+    "answers": [
+      "Kourou",
+      "Paris",
+      "Toulouse",
+      "Marseille"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+    "answers": [
+      "Les Journées du patrimoine",
+      "Le 1er janvier",
+      "Le 14 juillet",
+      "Tous les dimanches"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qu'est-ce que la France d'outre-mer ?",
+    "answers": [
+      "Les territoires français hors d’Europe",
+      "Les pays voisins",
+      "Les anciennes colonies",
+      "Les régions métropolitaines"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel est le 101ème département français depuis 2011 ?",
+    "answers": [
+      "Mayotte",
+      "La Réunion",
+      "La Guyane",
+      "La Corse"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel est le chef-lieu de la région Bretagne ?",
+    "answers": [
+      "Rennes",
+      "Brest",
+      "Quimper",
+      "Saint-Malo"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel est le principal port maritime de France ?",
+    "answers": [
+      "Marseille",
+      "Le Havre",
+      "Bordeaux",
+      "Nantes"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quel traité concerne la construction de l'Union européenne ?",
+    "answers": [
+      "Le traité de Maastricht",
+      "Le traité de Versailles",
+      "Le traité de Rome",
+      "Le traité de Schengen"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle chaîne de montagnes est située entre la France et l'Espagne ?",
+    "answers": [
+      "Les Pyrénées",
+      "Les Alpes",
+      "Le Massif central",
+      "Les Vosges"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+    "answers": [
+      "Les Alpes",
+      "Les Pyrénées",
+      "Les Vosges",
+      "Le Jura"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle mer se situe entre la France et l'Angleterre ?",
+    "answers": [
+      "La Manche",
+      "La mer Méditerranée",
+      "La mer du Nord",
+      "La Baltique"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle île fait partie des Antilles françaises ?",
+    "answers": [
+      "La Martinique",
+      "La Réunion",
+      "La Corse",
+      "Mayotte"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle île française est située dans l'océan Indien ?",
+    "answers": [
+      "La Réunion",
+      "La Martinique",
+      "La Corse",
+      "Saint-Pierre"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Quelle île française se trouve au sud-est du continent africain ?",
+    "answers": [
+      "La Réunion",
+      "La Guadeloupe",
+      "La Corse",
+      "Saint-Martin"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Auguste Renoir ?",
+    "answers": [
+      "Un peintre impressionniste",
+      "Un écrivain",
+      "Un sculpteur",
+      "Un politicien"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Auguste Rodin ?",
+    "answers": [
+      "Un sculpteur",
+      "Un peintre",
+      "Un écrivain",
+      "Un compositeur"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était George Sand ?",
+    "answers": [
+      "Une écrivaine",
+      "Une peintre",
+      "Une reine",
+      "Une scientifique"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Marguerite Yourcenar ?",
+    "answers": [
+      "Une écrivaine",
+      "Une peintre",
+      "Une chanteuse",
+      "Une actrice"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Molière ?",
+    "answers": [
+      "Un dramaturge",
+      "Un peintre",
+      "Un roi",
+      "Un musicien"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Monsieur Rouget de Lisle ?",
+    "answers": [
+      "Le compositeur de la Marseillaise",
+      "Un peintre",
+      "Un président",
+      "Un général"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Paul Cézanne ?",
+    "answers": [
+      "Un peintre",
+      "Un écrivain",
+      "Un musicien",
+      "Un sculpteur"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était Simone de Beauvoir ?",
+    "answers": [
+      "Une philosophe et écrivaine",
+      "Une peintre",
+      "Une reine",
+      "Une scientifique"
+    ],
+    "correct": 0
+  },
+  {
+    "category": "Histoire géographie et culture",
+    "question": "Qui était un célèbre compositeur français ?",
+    "answers": [
+      "Claude Debussy",
+      "Pablo Picasso",
+      "Victor Hugo",
+      "Émile Zola"
+    ],
+    "correct": 0
+  }
+]

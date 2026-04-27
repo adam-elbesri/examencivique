@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+  <title>Examen Civique Gratuit : Entraînements et Examen blanc</title>
+  <meta name="description" content="Entraîne-toi gratuitement à l’examen civique avec des quiz, questions officielles et un examen blanc pour réussir ton test.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQ3D4BJN1H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VQ3D4BJN1H');
+</script>
+
+</head>
+<body>
+<header class="main-header">
+    <div class="header-content">
+                    <div class="logo" onclick="location.reload()">🇫🇷</div>
+
+        <nav class="nav-links">
+            <button onclick="location.reload()">Accueil</button>
+            <button onclick="showExamInfo()">Examen blanc</button>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section id="menu">
+        <div class="hero">
+            <h1>Préparation à l'Examen Civique 2026</h1>
+            <p>Maîtrisez les questions de connaissances qui pourront être posées lors de l'examen civique avec notre simulateur gratuit.</p>
+        </div>
+
+        <div class="grid-cards">
+            <div class="card" onclick="showTraining()">
+                <div class="card-body">
+                    <div class="card-icon">📚</div>
+                    <h3>Entraînement gratuit</h3>
+                    <p>Révisez par thématique pour cibler vos points faibles.</p>
+                </div>
+                <button class="btn-primary full-width">S'entraîner</button>
+            </div>
+
+            <div class="card" onclick="showExamInfo()">
+                <div class="card-body">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Examen Civique Blanc gratuit</h3>
+                    <p>Conditions réelles : 40 questions en 45 minutes.</p>
+                </div>
+                <button class="btn-secondary full-width">Lancer l'examen</button>
+            </div>
+
+            <div class="card" onclick="startRevision()">
+                <div class="card-body">
+                    <div class="card-icon">🔄</div>
+                    <h3>Mes erreurs</h3>
+                    <p>Repassez uniquement les questions échouées.</p>
+                </div>
+                <button class="btn-ghost full-width">Réviser</button>
+            </div>
+
+            <div class="card" onclick="startAllQuestions()">
+                <div class="card-body">
+                    <div class="card-icon">📋</div>
+                    <h3>Toutes les questions</h3>
+                    <p>Parcourez l'intégralité des questions et marquez les difficiles.</p>
+                </div>
+                <button class="btn-ghost full-width">Commencer</button>
+            </div>
+
+            <div class="card" onclick="startFlagged()">
+                <div class="card-body">
+                    <div class="card-icon">🚩</div>
+                    <h3>Questions difficiles</h3>
+                    <p>Révisez les questions officielles marquées comme difficiles.</p>
+                </div>
+                <button class="btn-ghost full-width">Réviser</button>
+            </div>
+
+            <div class="card" onclick="startMyFlagged()">
+                <div class="card-body">
+                    <div class="card-icon">⭐</div>
+                    <h3>Mes questions difficiles</h3>
+                    <p>Révisez uniquement les questions que <strong>vous</strong> avez marquées avec 🚩.</p>
+                </div>
+                <button class="btn-ghost full-width" id="flagged-btn">Réviser <span id="flagged-count-badge"></span></button>
+            </div>
+
+            <div class="card" onclick="showScores()">
+                <div class="card-body">
+                    <div class="card-icon">📊</div>
+                    <h3>Ma progression</h3>
+                    <p>Vérifiez vos anciens résultats.</p>
+                </div>
+                <button class="btn-ghost full-width">Voir</button>
+            </div>
+
+            <div class="settings-section">
+                <h3>⚙️ Paramètres d'entraînement</h3>
+                <div class="setting-item">
+                    <div class="setting-text">
+                        <strong>Correction immédiate</strong>
+                        <p>Afficher la bonne réponse après chaque clic</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="show-correction-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="themes" class="hidden">
+        <div class="section-header">
+            <h2>Choisir une thématique</h2>
+            <p>Sélectionnez un domaine pour commencer l'entraînement.</p>
+        </div>
+        <div id="themes-buttons" class="grid-themes"></div>
+    </section>
+
+    <section id="exam-info" class="hidden">
+        <div class="modal-card">
+            <h2>Mode Examen Blanc</h2>
+            <div class="rules-box">
+                <div class="rule">⏱️ 45 minutes</div>
+                <div class="rule">📑 40 questions aléatoires</div>
+                <div class="rule">🎯 Seuil de réussite : 32/40</div>
+            </div>
+            <button class="btn-primary full-width" onclick="startExam()">Commencer l'épreuve</button>
+            <button class="btn-ghost full-width" style="margin-top:10px" onclick="location.reload()">Annuler</button>
+        </div>
+    </section>
+
+    <section id="quiz" class="hidden">
+        <div class="quiz-top">
+            <span id="category-tag" class="badge">Catégorie</span>
+            <div id="timer" class="timer-display"></div>
+        </div>
+        <div class="progress-wrapper">
+            <div class="progress-info">
+                <span id="progress-text">Question 1/40</span>
+                <span id="progress-percent">0%</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-bar"></div>
+            </div>
+        </div>
+        <h2 id="question" class="question-text"></h2>
+        <div id="answers" class="answers-list"></div>
+        <div class="quiz-footer">
+            <div class="footer-actions">
+                <button id="flag-btn" class="btn-flag" onclick="toggleFlag()">🚩 Marquer comme difficile</button>
+                <button id="next-btn" class="btn-primary hidden" onclick="nextQuestion()">Suivant ➔</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="end" class="hidden">
+        <div class="result-card">
+            <h2 id="end-title">Résultats</h2>
+            <div class="score-circle">
+                <span id="final-score">0/0</span>
+            </div>
+            <p id="verdict" class="verdict-text"></p>
+            <div id="quiz-review" class="review-container"></div>
+            <div class="actions">
+                <button class="btn-primary" onclick="location.reload()">Retour Accueil</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="scores" class="hidden">
+        <div class="section-header">
+            <h2>Historique de progression</h2>
+        </div>
+        <div class="table-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Mode</th>
+                    <th>Score</th>
+                </tr>
+                </thead>
+                <tbody id="scores-body"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
