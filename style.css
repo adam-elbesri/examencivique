@@ -144,6 +144,7 @@ h2 { font-size: 1.75rem; }
 .source { max-width: 40em; }
 .source .link { gap: .6rem; margin-left: 0; text-decoration: underline; }
 .source .icon { --tint: #c9d8f3; }
+.source > * + * { margin-top: .75rem; }
 .source-note { color: var(--ink-soft); font-size: 1rem; }
 .source-note a { color: var(--email); }
 

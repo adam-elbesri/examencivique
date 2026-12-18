@@ -2,18 +2,20 @@
 """Génère les pages statiques, le sitemap et les balises de partage à partir de questions.json.
 
 Usage : python3 outils/generer-pages.py
-À relancer après toute modification de questions.json ou de SITE.
+À relancer après TOUTE modification du site (questions, style, script, textes) :
+le script met aussi à jour sw.js, qui gère la copie hors ligne des visiteurs.
 """
-import json, re
+import hashlib, json, re
 from html import escape
 from pathlib import Path
 
 # Adresse publique du site, avec la barre finale. Seul endroit à modifier pour changer de domaine.
 SITE = "https://adam-elbesri.github.io/examencivique/"
 MAJ = "2026-12-18"
-CSS = "6"
 
 RACINE = Path(__file__).resolve().parent.parent
+empreinte = lambda *f: hashlib.sha256(b"".join((RACINE / n).read_bytes() for n in f)).hexdigest()[:10]
+CSS, JS = empreinte("style.css"), empreinte("script.js")
 QUESTIONS = json.loads((RACINE / "questions.json").read_text(encoding="utf-8"))
 PDF = "documents/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf"
 
@@ -97,6 +99,8 @@ def pied(base):
 
 
 INDEX = (RACINE / "index.html").read_text(encoding="utf-8")
+INDEX = re.sub(r"style\.css\?v=\w+", f"style.css?v={CSS}", INDEX)
+INDEX = re.sub(r"script\.js\?v=\w+", f"script.js?v={JS}", INDEX)
 LOGO = re.search(r'<svg class="brand-mark".*?</svg>', INDEX, re.S)[0]
 GTAG = re.search(r"    <!-- Google tag.*?</script>\n    <script>.*?</script>", INDEX, re.S)[0]
 
@@ -122,7 +126,8 @@ def page(url, titre, desc, h1, corps, donnees, courant=""):
     <meta name="theme-color" content="#17397f">
     <link rel="icon" href="{base}favicon.ico" sizes="32x32">
     <link rel="icon" type="image/svg+xml" href="{base}favicon.svg">
-    <link rel="apple-touch-icon" href="{base}favicon.png">
+    <link rel="apple-touch-icon" href="{base}icones/apple-touch-icon.png">
+    <link rel="manifest" href="{base}manifest.webmanifest">
     <link rel="preload" href="{base}fonts/sofia-semi-condensed.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{base}fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{base}style.css?v={CSS}">
@@ -148,6 +153,7 @@ def page(url, titre, desc, h1, corps, donnees, courant=""):
 {corps.replace("{base}", base)}
 </main>
 {pied(base)}
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("{base}sw.js").catch(() => {{}});</script>
 </body>
 </html>
 """
@@ -286,4 +292,15 @@ urls = ["", "examen-blanc/", "examen-civique/"] + [t["url"] for t in THEMES]
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{MAJ}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 (RACINE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
+# ---------- Service worker : copie hors ligne ----------
+# Le PDF et l'image de partage restent en ligne seulement, pour ne pas alourdir l'installation.
+fixes = ["questions.json", "difficultQuestions.json", "manifest.webmanifest", "favicon.ico", "favicon.svg",
+         "fonts/sofia-semi-condensed.woff2", "fonts/atkinson-next.woff2",
+         "icones/icone-192.png", "icones/icone-512.png", "icones/apple-touch-icon.png"]
+fixes = [f for f in fixes if (RACINE / f).exists()]
+liste = ["./" + u for u in urls] + [f"style.css?v={CSS}", f"script.js?v={JS}"] + fixes
+version = empreinte("outils/sw.modele.js", "style.css", "script.js", *[u + "index.html" for u in urls], *fixes)
+(RACINE / "sw.js").write_text((RACINE / "outils/sw.modele.js").read_text(encoding="utf-8")
+    .replace("__VERSION__", version).replace("__FICHIERS__", json.dumps(liste, indent=4)), encoding="utf-8")
+
 print(f"{len(urls)} pages, {len(QUESTIONS)} questions, adresse {SITE}")
