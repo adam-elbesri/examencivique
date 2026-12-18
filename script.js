@@ -75,6 +75,7 @@ function loadQuestions() {
             allQuestions = data;
             refreshMenu();
             showTryQuestion();
+            startFromLink();
         })
         .catch(() => { $('load-error').hidden = false; });
 
@@ -83,6 +84,22 @@ function loadQuestions() {
         .then(res => res.ok ? res.json() : [])
         .then(data => { difficultQuestions = data; refreshMenu(); })
         .catch(() => {});
+}
+
+// Liens « S'entraîner » des pages de contenu : #quiz-examen ou #quiz-<thème>
+const THEME_LINKS = {
+    'principes-et-valeurs': 'Principes et valeurs de la République',
+    'institutions': 'Système institutionnel et politique',
+    'droits-et-devoirs': 'Droits et devoirs',
+    'histoire-geographie-culture': 'Histoire géographie et culture',
+    'vivre-en-france': 'Vivre dans la société française'
+};
+function startFromLink() {
+    const key = location.hash.replace('#quiz-', '');
+    if (session || key === location.hash) return;
+    history.replaceState(null, '', location.pathname + location.search);
+    if (key === 'examen') STARTERS.exam();
+    else if (THEME_LINKS[key]) startTheme(THEME_LINKS[key]);
 }
 
 /* ---------- Navigation ---------- */

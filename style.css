@@ -147,6 +147,33 @@ h2 { font-size: 1.75rem; }
 .source-note { color: var(--ink-soft); font-size: 1rem; }
 .source-note a { color: var(--email); }
 
+/* Pages de contenu */
+.article h2 { margin-top: 3rem; }
+.article > p, .article > ul { margin-top: 1rem; }
+.article a:not(.btn), .hero-note a { color: var(--email); text-underline-offset: .2em; }
+.article .source-note { margin-top: 2.5rem; }
+.article .facts { margin-top: 1rem; }
+.crumbs { margin-bottom: 1.25rem; font-size: 1rem; color: var(--ink-soft); }
+.bullets { display: grid; gap: .5rem; padding-left: 1.25rem; list-style: disc; }
+.bullets ::marker { color: var(--lisere); }
+.toc, .link-list { display: grid; gap: .25rem; }
+.article .toc { margin-top: 2rem; padding: 1rem 1.25rem; background: var(--zinc); border-radius: 6px; }
+.toc li, .link-list li { padding-block: .35rem; }
+.link-list a { color: var(--email); font-weight: 600; text-underline-offset: .2em; }
+.qa { margin-top: 1rem; }
+.qa > div { padding-block: 1rem; border-top: 1px solid var(--line); }
+.qa dt { font-weight: 700; }
+.qa dd { margin-top: .3rem; padding-left: .85rem; border-left: 4px solid var(--lisere); }
+
+/* Pied de page */
+.site-footer { margin-top: 2rem; padding-block: 2.5rem; background: var(--zinc); }
+.footer-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; }
+.footer-cols > p { grid-column: 1 / -1; max-width: 44em; color: var(--ink-soft); }
+.site-footer h2 { font-size: 1.3rem; margin-bottom: .5rem; }
+.site-footer li { padding-block: .35rem; }
+.site-footer a { color: var(--ink); text-underline-offset: .2em; }
+[data-view="quiz"] .site-footer { display: none; }
+
 /* Règles */
 .facts { margin-block: 2rem; border-block: 1px solid var(--line); }
 .facts > div { display: grid; grid-template-columns: 12rem 1fr; gap: .25rem 1rem; padding-block: 1rem; }
@@ -227,7 +254,8 @@ dialog p { margin-top: .75rem; }
 }
 @media (max-width: 600px) {
     .site-header { padding-top: .4rem; }
-    .site-nav { width: 100%; justify-content: space-between; gap: 1rem; }
+    .site-nav { width: 100%; justify-content: space-between; gap: .75rem; font-size: 1rem; }
+    .footer-cols { grid-template-columns: 1fr; }
     .narrow { padding-block: 1.75rem 3rem; }
     .hero-actions .btn, .actions .btn { width: 100%; }
     .plaque { min-height: 8.5rem; padding: 1.1rem 1.2rem; border-width: 6px; }
@@ -236,6 +264,7 @@ dialog p { margin-top: .75rem; }
     html:has([data-view="quiz"]) { scroll-padding-bottom: 6.5rem; }
     .facts > div { grid-template-columns: 1fr; }
     .facts dd { padding-left: 2.25rem; }
+    .article .facts dd { padding-left: 0; }
     .theme-scores li { grid-template-columns: 1fr auto; gap: .4rem 1rem; }
     .theme-scores .meter { grid-column: 1 / -1; grid-row: 2; }
     #quiz { padding-top: .25rem; padding-bottom: 7rem; }

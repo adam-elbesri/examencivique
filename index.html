@@ -3,15 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Examen Civique Gratuit : Entraînements et Examen blanc</title>
-    <meta name="description" content="Entraîne-toi gratuitement à l’examen civique avec des quiz, questions officielles et un examen blanc pour réussir ton test.">
+    <title>Examen civique naturalisation 2027 : quiz et examen blanc gratuits</title>
+    <meta name="description" content="Préparez gratuitement l’examen civique de naturalisation : les 258 questions de connaissance officielles en quiz, par thème, et un examen blanc de 40 questions.">
     <meta name="theme-color" content="#17397f">
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="apple-touch-icon" href="favicon.png">
     <link rel="preload" href="fonts/sofia-semi-condensed.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=6">
+    <!-- balises -->
+    <link rel="canonical" href="https://adam-elbesri.github.io/examencivique/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Examen civique">
+    <meta property="og:title" content="Examen civique naturalisation 2027 : quiz et examen blanc gratuits">
+    <meta property="og:description" content="Préparez gratuitement l’examen civique de naturalisation : les 258 questions de connaissance officielles en quiz, par thème, et un examen blanc de 40 questions.">
+    <meta property="og:url" content="https://adam-elbesri.github.io/examencivique/">
+    <meta property="og:image" content="https://adam-elbesri.github.io/examencivique/partage.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Examen civique de naturalisation : entraînement et examen blanc gratuits">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Examen civique", "url": "https://adam-elbesri.github.io/examencivique/", "inLanguage": "fr", "description": "Préparez gratuitement l’examen civique de naturalisation : les 258 questions de connaissance officielles en quiz, par thème, et un examen blanc de 40 questions."}]}</script>
+<!-- /balises -->
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VQ3D4BJN1H"></script>
@@ -75,8 +90,9 @@
         </a>
         <nav class="site-nav" aria-label="Navigation principale">
             <a href="#entrainement" data-go="entrainement">Thèmes</a>
-            <a href="#examen" data-go="exam-info">Examen blanc</a>
+            <a href="examen-blanc/" data-go="exam-info">Examen blanc</a>
             <a href="#resultats" data-go="scores">Résultats</a>
+            <a href="examen-civique/">L'examen</a>
         </nav>
     </div>
 </header>
@@ -92,13 +108,13 @@
     <section id="menu" class="view">
         <div class="wrap hero">
             <div class="hero-text">
-                <h1 tabindex="-1">Préparation à l'examen civique 2027</h1>
-                <p>Entraînez-vous gratuitement sur les questions de connaissances qui peuvent être posées le jour de l'examen.</p>
+                <h1 tabindex="-1">Préparation à l'examen civique de naturalisation 2027</h1>
+                <p>Entraînez-vous gratuitement sur les 258 questions de connaissance de la liste officielle.</p>
                 <div class="hero-actions">
-                    <a class="btn btn-primary" href="#examen" data-go="exam-info">Passer un examen blanc</a>
+                    <a class="btn btn-primary" href="examen-blanc/" data-go="exam-info">Passer un examen blanc</a>
                     <a class="btn btn-quiet" href="#entrainement" data-go="entrainement">Choisir un thème</a>
                 </div>
-                <p class="hero-note">L'examen blanc compte 40 questions à faire en 45 minutes.</p>
+                <p class="hero-note">Le vrai examen comprend aussi 12 questions de mise en situation, que ce site ne couvre pas. <a href="examen-civique/">Comprendre l'examen</a></p>
             </div>
 
             <div class="try" aria-labelledby="try-question">
@@ -174,6 +190,22 @@
 
         <div class="wrap block">
             <div class="block-intro">
+                <h2>Lire les questions et réponses</h2>
+                <p>Pour réviser sans quiz : toutes les questions d'un thème sur une page, avec la bonne réponse.</p>
+            </div>
+            <ul class="link-list">
+                <!-- lecture -->
+                <li><a href="questions/principes-et-valeurs/">Principes et valeurs de la République</a></li>
+                <li><a href="questions/institutions/">Système institutionnel et politique</a></li>
+                <li><a href="questions/droits-et-devoirs/">Droits et devoirs</a></li>
+                <li><a href="questions/histoire-geographie-culture/">Histoire, géographie et culture</a></li>
+                <li><a href="questions/vivre-en-france/">Vivre dans la société française</a></li>
+<!-- /lecture -->
+            </ul>
+        </div>
+
+        <div class="wrap block">
+            <div class="block-intro">
                 <h2>Liste officielle des questions</h2>
             </div>
             <div class="source">
@@ -189,11 +221,12 @@
         <h1 tabindex="-1">Examen civique blanc gratuit</h1>
         <p class="lead">Installez-vous au calme : le chronomètre démarre dès que vous commencez.</p>
         <dl class="facts">
-            <div><dt><svg class="icon"><use href="#i-liste"/></svg>Questions</dt><dd>40, tirées au hasard dans tous les thèmes</dd></div>
+            <div><dt><svg class="icon"><use href="#i-liste"/></svg>Questions</dt><dd>40 questions de connaissance, tirées au hasard dans tous les thèmes</dd></div>
             <div><dt><svg class="icon"><use href="#i-chrono"/></svg>Durée</dt><dd>45 minutes</dd></div>
             <div><dt><svg class="icon"><use href="#i-juste"/></svg>Pour réussir</dt><dd>32 bonnes réponses sur 40</dd></div>
         </dl>
         <p>Vous pouvez passer une question, revenir en arrière et changer de réponse. La correction s'affiche à la fin.</p>
+        <p>Le vrai examen compte 28 questions de connaissance et 12 de mise en situation. Ce site ne couvre pas les mises en situation.</p>
         <div class="actions">
             <button type="button" class="btn btn-primary" data-start="exam">Commencer l'examen</button>
             <a class="btn btn-quiet" href="#" data-go="menu">Retour à l'accueil</a>
@@ -267,6 +300,32 @@
     </section>
 </main>
 
+<!-- pied -->
+<footer class="site-footer">
+    <div class="wrap footer-cols">
+        <div>
+            <h2>Questions et réponses</h2>
+            <ul>
+                <li><a href="questions/principes-et-valeurs/">Principes et valeurs de la République</a></li>
+                <li><a href="questions/institutions/">Système institutionnel et politique</a></li>
+                <li><a href="questions/droits-et-devoirs/">Droits et devoirs</a></li>
+                <li><a href="questions/histoire-geographie-culture/">Histoire, géographie et culture</a></li>
+                <li><a href="questions/vivre-en-france/">Vivre dans la société française</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Se préparer</h2>
+            <ul>
+                <li><a href="examen-blanc/">Examen blanc</a></li>
+                <li><a href="examen-civique/">Comprendre l'examen civique</a></li>
+                <li><a href="documents/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf">Liste officielle des questions (PDF)</a></li>
+            </ul>
+        </div>
+        <p>Ce site prépare aux questions de connaissance de l'examen civique pour la naturalisation. Il ne couvre pas les questions de mise en situation.</p>
+    </div>
+</footer>
+<!-- /pied -->
+
 <dialog id="dialog" aria-labelledby="dialog-title">
     <h2 id="dialog-title"></h2>
     <p id="dialog-text"></p>
@@ -274,6 +333,6 @@
 </dialog>
 
 <noscript><p class="notice wrap">Activez JavaScript dans votre navigateur pour répondre aux questions.</p></noscript>
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adam-elbesri.github.io/examencivique/sitemap.xml
