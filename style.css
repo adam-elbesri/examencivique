@@ -1,5 +1,8 @@
 /* Référence visuelle : la plaque de rue en tôle émaillée.
    La plaque porte la question ; tout le reste s'efface autour d'elle. */
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-next.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Sofia Sans Semi Condensed"; src: url("fonts/sofia-semi-condensed.woff2") format("woff2"); font-weight: 700 800; font-display: swap; }
+
 :root {
     --email: #17397f;      /* bleu émail : plaque et actions */
     --email-dark: #102a61;
@@ -53,7 +56,7 @@ h2 { font-size: 1.75rem; }
 .site-header { border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: .25rem 1.5rem; min-height: 4.25rem; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: .6rem; font: 800 1.45rem/1 var(--display); color: var(--ink); text-decoration: none; min-height: 2.75rem; }
-.cocarde { width: 1.9rem; height: 1.9rem; }
+.brand-mark { width: 2.75rem; height: 2.75rem; }
 .site-nav { display: flex; gap: 1.75rem; }
 .site-nav a { color: var(--ink); text-decoration: none; padding-block: .65rem; border-bottom: 3px solid transparent; }
 .site-nav a:hover { border-color: var(--line); }
@@ -80,7 +83,7 @@ h2 { font-size: 1.75rem; }
 
 /* Réponses */
 .answers { display: grid; gap: .6rem; margin-top: 1rem; }
-.answer { display: flex; align-items: center; gap: .9rem; width: 100%; min-height: 3.5rem; padding: .7rem 1rem .7rem .75rem; background: #fff; border: 2px solid var(--line); border-radius: 6px; text-align: left; line-height: 1.35; }
+.answer { display: flex; align-items: center; gap: .9rem; width: 100%; min-height: 3.5rem; padding: .7rem 1rem .7rem .75rem; background: #fff; border: 2px solid var(--zinc-dark); border-radius: 6px; text-align: left; line-height: 1.35; }
 .answer-key { display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border-radius: 4px; background: var(--zinc); font-weight: 700; }
 .answer-key .icon { width: 1.35rem; height: 1.35rem; stroke-width: 2.6; }
 .answer-text { flex: 1; min-width: 0; }
@@ -137,6 +140,13 @@ h2 { font-size: 1.75rem; }
 .toggle-text > * { display: block; }
 .toggle-text span { font-size: 1rem; color: var(--ink-soft); }
 
+/* Source officielle */
+.source { max-width: 40em; }
+.source .link { gap: .6rem; margin-left: 0; text-decoration: underline; }
+.source .icon { --tint: #c9d8f3; }
+.source-note { color: var(--ink-soft); font-size: 1rem; }
+.source-note a { color: var(--email); }
+
 /* Règles */
 .facts { margin-block: 2rem; border-block: 1px solid var(--line); }
 .facts > div { display: grid; grid-template-columns: 12rem 1fr; gap: .25rem 1rem; padding-block: 1rem; }
@@ -156,7 +166,7 @@ h2 { font-size: 1.75rem; }
 .category { margin: 1.5rem 0 .6rem; color: var(--ink-soft); }
 .quiz-bar { display: flex; gap: .75rem; margin-top: 1.5rem; }
 #next-btn { min-width: 13rem; }
-.btn-flag { margin-right: auto; border-color: var(--line); color: var(--ink); }
+.btn-flag { margin-right: auto; border-color: var(--zinc-dark); color: var(--ink); }
 .btn-flag[aria-pressed="true"] { border-color: var(--ink); }
 .btn-flag[aria-pressed="true"] .icon { --tint: var(--jaune); }
 
@@ -221,7 +231,9 @@ dialog p { margin-top: .75rem; }
     .narrow { padding-block: 1.75rem 3rem; }
     .hero-actions .btn, .actions .btn { width: 100%; }
     .plaque { min-height: 8.5rem; padding: 1.1rem 1.2rem; border-width: 6px; }
-    .answer-tag { display: none; }
+    /* Masqué à l'œil (l'icône suffit), toujours lu par les lecteurs d'écran */
+    .answer-tag { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    html:has([data-view="quiz"]) { scroll-padding-bottom: 6.5rem; }
     .facts > div { grid-template-columns: 1fr; }
     .facts dd { padding-left: 2.25rem; }
     .theme-scores li { grid-template-columns: 1fr auto; gap: .4rem 1rem; }
@@ -233,6 +245,16 @@ dialog p { margin-top: .75rem; }
     .quiz-bar .btn { padding-inline: .8rem; }
     #next-btn { flex: 1; min-width: 0; }
     .examen .btn-flag span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+/* Zoom fort ou téléphone à l'horizontale : la barre ne doit pas couvrir les réponses */
+@media (max-width: 600px) and (max-height: 480px) {
+    .quiz-bar { position: static; padding-inline: 0; }
+    #quiz { padding-bottom: 2rem; }
+}
+@media (forced-colors: active) {
+    .toggle-track, .bar, .meter, .gauge { border: 1px solid; }
+    .toggle-track::before, .bar span, .meter > span, .gauge span { background: Highlight; }
+    .answer[aria-pressed="true"], .answer.correct { border: 4px solid Highlight; }
 }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }

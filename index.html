@@ -6,13 +6,12 @@
     <title>Examen Civique Gratuit : Entraînements et Examen blanc</title>
     <meta name="description" content="Entraîne-toi gratuitement à l’examen civique avec des quiz, questions officielles et un examen blanc pour réussir ton test.">
     <meta name="theme-color" content="#17397f">
-    <link rel="icon" href="favicon.ico">
-    <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="apple-touch-icon" href="favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Sofia+Sans+Semi+Condensed:wght@700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="preload" href="fonts/sofia-semi-condensed.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css?v=5">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VQ3D4BJN1H"></script>
@@ -71,9 +70,7 @@
 <header class="site-header">
     <div class="wrap header-row">
         <a class="brand" href="#" data-go="menu">
-            <svg class="cocarde" viewBox="0 0 32 32" aria-hidden="true">
-                <circle cx="16" cy="16" r="15.5" fill="#c4262e"/><circle cx="16" cy="16" r="10.6" fill="#fff"/><circle cx="16" cy="16" r="5.8" fill="#17397f"/>
-            </svg>
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8L52.78 20L52.78 44L32 56L11.22 44L11.22 20z" fill="#1d6b4c" stroke="#1d6b4c" stroke-width="13" stroke-linejoin="round"/><path d="M32 8L52.78 20L52.78 44L32 56L11.22 44L11.22 20z" fill="#fff" stroke="#fff" stroke-width="6.5" stroke-linejoin="round"/><path d="M32 8L52.78 20L52.78 44L32 56L11.22 44L11.22 20z" fill="#17397f" stroke="#17397f" stroke-width="3" stroke-linejoin="round"/><path d="M21.93 26.23L28.25 32.54L28.25 45.27L15.57 32.59z" fill="#ef4350"/><path d="M28.25 32.54L42.07 18.73L48.43 25.09L28.25 45.27z" fill="#fff"/></svg>
             <span>Examen civique</span>
         </a>
         <nav class="site-nav" aria-label="Navigation principale">
@@ -95,7 +92,7 @@
     <section id="menu" class="view">
         <div class="wrap hero">
             <div class="hero-text">
-                <h1 tabindex="-1">Préparation à l'examen civique 2026</h1>
+                <h1 tabindex="-1">Préparation à l'examen civique 2027</h1>
                 <p>Entraînez-vous gratuitement sur les questions de connaissances qui peuvent être posées le jour de l'examen.</p>
                 <div class="hero-actions">
                     <a class="btn btn-primary" href="#examen" data-go="exam-info">Passer un examen blanc</a>
@@ -173,6 +170,17 @@
                     <span class="row-main"><span class="row-title">Toutes les questions</span><span class="row-sub" id="all-sub">Tous les thèmes mélangés</span></span>
                     <svg class="icon chev"><use href="#i-chevron"/></svg></button></li>
             </ul>
+        </div>
+
+        <div class="wrap block">
+            <div class="block-intro">
+                <h2>Liste officielle des questions</h2>
+            </div>
+            <div class="source">
+                <p>Le ministère de l'Intérieur publie la liste des questions de connaissance de l'examen civique pour la naturalisation. Le document donne les questions, sans les réponses.</p>
+                <p><a class="link link-icon" href="documents/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf"><svg class="icon" aria-hidden="true"><use href="#i-liste"/></svg>Ouvrir la liste officielle (PDF, 11 pages, 317 Ko)</a></p>
+                <p class="source-note">Source : <a href="https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html">ministère de l'Intérieur, questions de connaissance pour l'examen civique, nationalité française</a>. Fichier daté du 12 décembre 2025.</p>
+            </div>
         </div>
     </section>
 
@@ -266,6 +274,6 @@
 </dialog>
 
 <noscript><p class="notice wrap">Activez JavaScript dans votre navigateur pour répondre aux questions.</p></noscript>
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
