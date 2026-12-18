@@ -90,6 +90,10 @@ function loadQuestions() {
 const ROUTES = { '': 'menu', entrainement: 'entrainement', examen: 'exam-info', resultats: 'scores', question: 'quiz', bilan: 'end' };
 const HASHES = Object.fromEntries(Object.entries(ROUTES).map(([hash, view]) => [view, hash]));
 
+// L'accueil garde le titre écrit dans le HTML, celui que Google indexe
+const HOME_TITLE = document.title;
+const TITLES = { 'exam-info': 'Examen blanc', quiz: 'Question en cours', end: 'Votre résultat', scores: 'Vos résultats' };
+
 function show(target, focus = true) {
     const view = target === 'entrainement' ? 'menu' : target;
     document.querySelectorAll('.view').forEach(s => { s.hidden = s.id !== view; });
@@ -98,6 +102,7 @@ function show(target, focus = true) {
         if (a.dataset.go === target) a.setAttribute('aria-current', 'page');
         else a.removeAttribute('aria-current');
     });
+    document.title = TITLES[view] ? `${TITLES[view]} | Examen civique` : HOME_TITLE;
     if (view === 'menu') refreshMenu();
     if (view === 'scores') renderScores();
 
@@ -488,9 +493,11 @@ $('retry-load').onclick = loadQuestions;
 $('show-correction-toggle').checked = store('correction', true);
 $('show-correction-toggle').onchange = e => save('correction', e.target.checked);
 
-// Clavier : A à D, ou 1 à 4, pour répondre
+// Clavier : A à D, ou 1 à 4, pour répondre. Actif seulement quand le focus est sur la question
+// ou ses réponses, pour ne pas gêner la commande vocale et les lecteurs d'écran (WCAG 2.1.4)
 document.addEventListener('keydown', e => {
     if (!session || $('dialog').open || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (document.activeElement !== $('question') && !$('answers').contains(document.activeElement)) return;
     const count = session.items[session.index].answers.length;
     let i = LETTERS.indexOf(e.key.toUpperCase());
     if (i === -1) i = parseInt(e.key, 10) - 1;
