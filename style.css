@@ -166,12 +166,25 @@ h2 { font-size: 1.75rem; }
 .qa dt { font-weight: 700; }
 .qa dd { margin-top: .3rem; padding-left: .85rem; border-left: 4px solid var(--lisere); }
 
+/* Bandeau de consentement : les deux choix ont le même poids */
+.consent { position: fixed; inset: auto 0 0; z-index: 4; padding-block: 1rem calc(1rem + env(safe-area-inset-bottom)); background: #fff; border-top: 3px solid var(--email); max-height: 70vh; overflow-y: auto; }
+.consent-row { display: flex; align-items: center; justify-content: space-between; gap: .9rem 2.5rem; }
+.consent p { max-width: 44em; font-size: 1.05rem; }
+.consent a { color: var(--email); text-underline-offset: .2em; }
+.consent-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; flex: none; }
+body { padding-bottom: var(--consent, 0); }
+html { scroll-padding-bottom: calc(var(--consent, 0px) + 1rem); }
+[data-view="quiz"] .consent { display: none; } /* ne jamais couvrir une question */
+[data-view="quiz"] { padding-bottom: 0; }
+code { font-size: .95em; }
+
 /* Pied de page */
 .site-footer { margin-top: 2rem; padding-block: 2.5rem; background: var(--zinc); }
 .footer-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; }
 .footer-cols > p { grid-column: 1 / -1; max-width: 44em; color: var(--ink-soft); }
 .site-footer h2 { font-size: 1.3rem; margin-bottom: .5rem; }
 .site-footer li { padding-block: .35rem; }
+.site-footer .link { padding: 0; color: var(--ink); font-weight: 400; }
 .site-footer a { color: var(--ink); text-underline-offset: .2em; }
 [data-view="quiz"] .site-footer { display: none; }
 
@@ -257,6 +270,8 @@ dialog p { margin-top: .75rem; }
     .site-header { padding-top: .4rem; }
     .site-nav { width: 100%; justify-content: space-between; gap: .75rem; font-size: 1rem; }
     .footer-cols { grid-template-columns: 1fr; }
+    .consent-row { display: grid; }
+    .consent-actions { width: 100%; }
     .narrow { padding-block: 1.75rem 3rem; }
     .hero-actions .btn, .actions .btn { width: 100%; }
     .plaque { min-height: 8.5rem; padding: 1.1rem 1.2rem; border-width: 6px; }

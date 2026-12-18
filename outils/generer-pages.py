@@ -12,10 +12,12 @@ from pathlib import Path
 # Adresse publique du site, avec la barre finale. Seul endroit à modifier pour changer de domaine.
 SITE = "https://adam-elbesri.github.io/examencivique/"
 MAJ = "2026-12-18"
+# Code de la balise HTML de Search Console (contenu de google-site-verification)
+VERIFICATION_GOOGLE = "aduNR3aiG9BC29NTuQtjO6Inpk_EGyDooEyTHypUn1E"
 
 RACINE = Path(__file__).resolve().parent.parent
 empreinte = lambda *f: hashlib.sha256(b"".join((RACINE / n).read_bytes() for n in f)).hexdigest()[:10]
-CSS, JS = empreinte("style.css"), empreinte("script.js")
+CSS, JS, CONSENT = empreinte("style.css"), empreinte("script.js"), empreinte("consentement.js")
 QUESTIONS = json.loads((RACINE / "questions.json").read_text(encoding="utf-8"))
 PDF = "documents/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf"
 
@@ -60,7 +62,8 @@ def typo(s):
 def balises(url, titre, desc, donnees):
     e = lambda s: escape(s, quote=True)
     ld = json.dumps({"@context": "https://schema.org", "@graph": donnees}, ensure_ascii=False).replace("</", "<\\/")
-    return f"""    <link rel="canonical" href="{SITE}{url}">
+    verif = f'    <meta name="google-site-verification" content="{VERIFICATION_GOOGLE}">\n' if VERIFICATION_GOOGLE and not url else ""
+    return f"""{verif}    <link rel="canonical" href="{SITE}{url}">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Examen civique">
@@ -91,6 +94,8 @@ def pied(base):
                 <li><a href="{base}examen-blanc/">Examen blanc</a></li>
                 <li><a href="{base}examen-civique/">Comprendre l'examen civique</a></li>
                 <li><a href="{base}{PDF}">Liste officielle des questions (PDF)</a></li>
+                <li><a href="{base}confidentialite/">Confidentialité</a></li>
+                <li><button type="button" class="link" data-cookies>Gérer les cookies</button></li>
             </ul>
         </div>
         <p>Ce site prépare aux questions de connaissance de l'examen civique pour la naturalisation. Il ne couvre pas les questions de mise en situation.</p>
@@ -101,8 +106,8 @@ def pied(base):
 INDEX = (RACINE / "index.html").read_text(encoding="utf-8")
 INDEX = re.sub(r"style\.css\?v=\w+", f"style.css?v={CSS}", INDEX)
 INDEX = re.sub(r"script\.js\?v=\w+", f"script.js?v={JS}", INDEX)
+INDEX = re.sub(r"consentement\.js\?v=\w+", f"consentement.js?v={CONSENT}", INDEX)
 LOGO = re.search(r'<svg class="brand-mark".*?</svg>', INDEX, re.S)[0]
-GTAG = re.search(r"    <!-- Google tag.*?</script>\n    <script>.*?</script>", INDEX, re.S)[0]
 
 
 def fil(*etapes):
@@ -133,7 +138,7 @@ def page(url, titre, desc, h1, corps, donnees, courant=""):
     <link rel="stylesheet" href="{base}style.css?v={CSS}">
 {balises(url, titre, desc, donnees)}
 
-{GTAG}
+    <script defer src="{base}consentement.js?v={CONSENT}"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -273,6 +278,30 @@ page("examen-civique/", "Examen civique et naturalisation : format, seuil, qui e
     </div>""",
      [fil(("Comprendre l'examen civique", "examen-civique/"))], "examen-civique/")
 
+# ---------- Confidentialité ----------
+page("confidentialite/", "Confidentialité et cookies | Examen civique",
+     "Quelles données ce site utilise, à quoi servent les cookies de mesure d'audience et comment changer d'avis.",
+     "Confidentialité et cookies", """    <p class="lead">Vous pouvez utiliser tout le site sans compte et sans accepter de cookies.</p>
+    <h2>Ce qui reste sur votre appareil</h2>
+    <p>Vos scores, vos erreurs, vos questions marquées, vos réglages et votre choix sur les cookies sont enregistrés dans votre navigateur. Le site ne les envoie nulle part. Pour les supprimer, effacez les données de ce site dans les réglages de votre navigateur.</p>
+    <h2>La mesure d'audience</h2>
+    <p>Si vous acceptez, le site utilise Google Analytics pour savoir combien de personnes le visitent et quelles pages elles lisent.</p>
+    <ul class="bullets">
+        <li><strong>Base légale :</strong> votre consentement.</li>
+        <li><strong>Données :</strong> pages vues, date, type d'appareil et de navigateur, zone géographique approximative, site de provenance, identifiant stocké dans un cookie.</li>
+        <li><strong>Destinataires :</strong> l'éditeur du site et Google, qui peut traiter ces données hors de l'Union européenne. Voir les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>.</li>
+        <li><strong>Durée des cookies :</strong> six mois au maximum. Ils s'appellent <code>_ga</code> et <code>_ga_</code> suivi d'un identifiant.</li>
+    </ul>
+    <p>Tant que vous n'avez pas accepté, rien n'est chargé depuis Google. Votre choix est gardé six mois, puis le site vous le redemande.</p>
+    <h2>Changer d'avis</h2>
+    <p>Vous pouvez modifier votre choix à tout moment. Si vous refusez, les cookies de mesure d'audience sont supprimés.</p>
+    <div class="actions"><button type="button" class="btn btn-quiet" data-cookies>Gérer les cookies</button></div>
+    <h2>L'hébergement</h2>
+    <p>Le site est hébergé par GitHub Pages, qui enregistre l'adresse IP des visiteurs pour des raisons de sécurité. Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p>
+    <h2>Vos droits et le contact</h2>
+    <p>Le site est édité par le titulaire du compte GitHub <a href="https://github.com/adam-elbesri">adam-elbesri</a>. Vous pouvez demander l'accès à vos données ou leur suppression en <a href="https://github.com/adam-elbesri/examencivique/issues">écrivant sur la page du projet</a>. Cette page est publique : n'y mettez pas d'informations personnelles. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>""",
+     [fil(("Confidentialité", "confidentialite/"))])
+
 # ---------- Accueil : balises, liens vers les thèmes et pied de page ----------
 titre = re.search(r"<title>(.*?)</title>", INDEX)[1]
 desc = re.search(r'<meta name="description" content="(.*?)">', INDEX)[1]
@@ -287,7 +316,7 @@ for nom, contenu in (
 (RACINE / "index.html").write_text(INDEX, encoding="utf-8")
 
 # ---------- Sitemap et robots ----------
-urls = ["", "examen-blanc/", "examen-civique/"] + [t["url"] for t in THEMES]
+urls = ["", "examen-blanc/", "examen-civique/", "confidentialite/"] + [t["url"] for t in THEMES]
 (RACINE / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{MAJ}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -298,8 +327,8 @@ fixes = ["questions.json", "difficultQuestions.json", "manifest.webmanifest", "f
          "fonts/sofia-semi-condensed.woff2", "fonts/atkinson-next.woff2",
          "icones/icone-192.png", "icones/icone-512.png", "icones/apple-touch-icon.png"]
 fixes = [f for f in fixes if (RACINE / f).exists()]
-liste = ["./" + u for u in urls] + [f"style.css?v={CSS}", f"script.js?v={JS}"] + fixes
-version = empreinte("outils/sw.modele.js", "style.css", "script.js", *[u + "index.html" for u in urls], *fixes)
+liste = ["./" + u for u in urls] + [f"style.css?v={CSS}", f"script.js?v={JS}", f"consentement.js?v={CONSENT}"] + fixes
+version = empreinte("outils/sw.modele.js", "style.css", "script.js", "consentement.js", *[u + "index.html" for u in urls], *fixes)
 (RACINE / "sw.js").write_text((RACINE / "outils/sw.modele.js").read_text(encoding="utf-8")
     .replace("__VERSION__", version).replace("__FICHIERS__", json.dumps(liste, indent=4)), encoding="utf-8")
 
