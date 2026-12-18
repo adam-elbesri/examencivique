@@ -525,3 +525,27 @@ const initial = ROUTES[location.hash.slice(1)] || 'menu';
 if (initial === 'quiz' || initial === 'end') history.replaceState(null, '', location.pathname + location.search);
 show(initial === 'quiz' || initial === 'end' ? 'menu' : initial, false);
 loadQuestions();
+
+/* ---------- Application installable ---------- */
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { /* le site marche sans */ });
+
+const installed = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+// iPadOS se présente comme un Mac, mais avec un écran tactile
+const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (ios && !installed) $('install').hidden = $('install-ios').hidden = false;
+
+let installPrompt = null;
+window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    installPrompt = e;
+    $('install').hidden = $('install-btn').hidden = false;
+});
+$('install-btn').onclick = async () => {
+    if (!installPrompt) return;
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+    installPrompt = null; // une invite ne sert qu'une fois ; le navigateur en renvoie une si besoin
+    $('install').hidden = true;
+};
+window.addEventListener('appinstalled', () => { $('install').hidden = true; });

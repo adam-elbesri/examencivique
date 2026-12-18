@@ -8,10 +8,11 @@
     <meta name="theme-color" content="#17397f">
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="preload" href="fonts/sofia-semi-condensed.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=b89a119dfd">
     <!-- balises -->
     <link rel="canonical" href="https://adam-elbesri.github.io/examencivique/">
     <meta property="og:type" content="website">
@@ -188,6 +189,18 @@
             </ul>
         </div>
 
+        <!-- Affiché seulement quand l'installation est possible et pas déjà faite -->
+        <div class="wrap block" id="install" hidden>
+            <div class="block-intro">
+                <h2>Réviser sans connexion</h2>
+            </div>
+            <div class="source">
+                <p>Installez le site comme une application. Les quiz et l'examen blanc marchent ensuite sans internet.</p>
+                <p id="install-ios" hidden>Sur iPhone ou iPad : touchez le bouton Partager du navigateur, puis « Sur l'écran d'accueil ».</p>
+                <button type="button" class="btn btn-primary" id="install-btn" hidden>Installer l'application</button>
+            </div>
+        </div>
+
         <div class="wrap block">
             <div class="block-intro">
                 <h2>Lire les questions et réponses</h2>
@@ -333,6 +346,6 @@
 </dialog>
 
 <noscript><p class="notice wrap">Activez JavaScript dans votre navigateur pour répondre aux questions.</p></noscript>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=379504b32d"></script>
 </body>
 </html>
