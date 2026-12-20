@@ -1,7 +1,7 @@
 // Fichier généré par outils/generer-pages.py à partir de outils/sw.modele.js : ne pas modifier sw.js à la main.
 // Le nom du cache dépend du contenu des fichiers : toute modification publiée crée un nouveau cache.
 const PREFIX = 'examen-civique-';
-const CACHE = PREFIX + '735740286b';
+const CACHE = PREFIX + 'e944058129';
 const FILES = [
     "./",
     "./examen-blanc/",
@@ -14,7 +14,7 @@ const FILES = [
     "./questions/vivre-en-france/",
     "style.css?v=89f7781feb",
     "script.js?v=379504b32d",
-    "consentement.js?v=5fde2822fe",
+    "consentement.js?v=879b90d64b",
     "questions.json",
     "difficultQuestions.json",
     "manifest.webmanifest",

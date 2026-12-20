@@ -1,6 +1,6 @@
 // Consentement à la mesure d'audience : rien n'est chargé depuis Google avant un « Accepter ».
 (() => {
-    const GA_ID = 'G-VQ3D4BJN1H';
+    const GA_ID = 'G-19VF3162V5';
     const KEY = 'consentement';
     const SIX_MONTHS = 182 * 24 * 3600 * 1000; // au-delà, on redemande
     const base = new URL('.', document.currentScript.src).href;
